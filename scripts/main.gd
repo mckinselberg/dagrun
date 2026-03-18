@@ -54,7 +54,8 @@ func _process(delta: float) -> void:
 # This keeps the score based on how far the player has moved to the right.
 func update_score() -> void:
 	# max(0.0, ...) prevents negative score if the player is ever moved backward.
-	# Godot 4.6 prefers an explicit type here because max() returns a Variant-like result.
+	# Godot 4.6 prefers an explicit type here.
+	# That keeps this value clearly treated as a number instead of a more generic Variant.
 	var distance_traveled: float = max(0.0, player.global_position.x - start_x)
 
 	# BEGINNER TWEAK:

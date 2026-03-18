@@ -22,8 +22,8 @@ func _on_body_entered(body: Node) -> void:
 	#
 	# "current_scene" means the scene the game is actively running right now.
 	# Here, that should be main.tscn.
-	# Godot 4.6 is stricter about inferred local variable types when warnings are treated as errors.
-	# Writing the type explicitly keeps the code calm and predictable.
+	# Godot 4.6 is a little stricter here when warnings are treated as errors.
+	# Writing the type explicitly helps the project stay easy to open and easy to edit.
 	var current_scene: Node = get_tree().current_scene
 
 	if current_scene and current_scene.has_method("win"):

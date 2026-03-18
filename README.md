@@ -1,6 +1,6 @@
 # Tiny Auto Runner Lesson
 
-This is a very small Godot 4 teaching project. It is a 2D one-button auto-runner inspired by Geometry Dash, but intentionally much simpler so a beginner can read the code, change it, and see results quickly.
+This is a very small Godot 4.6 teaching project. It is a 2D one-button auto-runner inspired by Geometry Dash, but intentionally much simpler so a beginner can read the code, change it, and see results quickly.
 
 ## Project Summary
 
@@ -38,9 +38,9 @@ project_root/
   README.md
 ```
 
-## How To Open In Godot 4
+## How To Open In Godot 4.6
 
-1. Open Godot 4.x.
+1. Open Godot 4.6.
 2. Choose **Import**.
 3. Select the `project.godot` file in this folder.
 4. Open the project.
