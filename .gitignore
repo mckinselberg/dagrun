@@ -1,0 +1,9 @@
+# Godot editor import/cache files
+.godot/
+
+# Local editor settings
+.vscode/
+
+# OS clutter
+Thumbs.db
+.DS_Store
